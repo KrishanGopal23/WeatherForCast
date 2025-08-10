@@ -1,0 +1,125 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%);
+  color: #222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.6);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.18);
+  backdrop-filter: blur(8px);
+  border-radius: 1.5rem;
+  padding: 2.5rem 3rem;
+  max-width: 90vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1.5px solid rgba(255,255,255,0.3);
+}
+
+.search {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+  
+}
+
+#search-input {
+  width: 50%;
+  padding: 0.5rem;
+  border: none;
+  border-radius: 1rem;
+  font-size: 1rem;
+  height: 2.5rem;
+}
+#search-button {
+  padding: 0.5rem 1rem;
+  margin-left: 0.5rem;
+  border: none;
+  border-radius: 1rem;
+  background-color: #2d6cdf;
+  color: white;
+  height: 2.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+
+h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #2d6cdf;
+  margin-bottom: 1.5rem;
+  text-shadow: 0 2px 8px rgba(45,108,223,0.08);
+}
+
+.weather-data {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  width: 100%;
+}
+
+.coord, .weather, .temp-details {
+  background: rgba(255,255,255,0.7);
+  border-radius: 1rem;
+  padding: 1.2rem 1rem;
+  box-shadow: 0 2px 12px 0 rgba(45,108,223,0.06);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.coord h2, .weather h2, .temp-details h2 {
+  font-size: 1.1rem;
+  color: #2d6cdf;
+  margin-bottom: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.coord p, .weather p, .temp-details p {
+  font-size: 1rem;
+  margin-bottom: 0.4rem;
+  color: #333;
+}
+
+#weather-main {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #4e54c8;
+}
+
+#weather-description {
+  font-size: 1rem;
+  color: #6a82fb;
+  margin-bottom: 0.5rem;
+}
+
+.temp-details span {
+  font-weight: 600;
+  color: #2d6cdf;
+}
+
+@media (max-width: 700px) {
+  .container {
+    padding: 1.2rem 0.5rem;
+    width: 98vw;
+  }
+  .weather-data {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}

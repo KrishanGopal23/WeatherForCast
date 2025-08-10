@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Weather ForCast</h1>
+
+    <div class="weather-data">
+
+      <div class="search">
+        <input type="text" id="search-input" placeholder="Enter city name">
+        <button id="search-button">Search</button>
+      </div>
+
+      <div class="coord">
+        <h2>Coordinates</h2>
+        <p>Latitude: <span id="lat">11</span></p>
+        <p>Longitude: <span id="lon">11</span></p>
+      </div>
+
+      <div class="weather">
+        <h2>looks..</h2>
+        <p id="weather-main">clouds</p>
+        <p id="weather-description">Broken clouds</p>
+      </div>
+
+      <div class="temp-details">
+        <h2>Temperature</h2>
+        <p>Current: <span id="temp">20</span>°C</p>
+        <p>Feels Like: <span id="feels-like">18</span>°C</p>
+        <p>Min: <span id="temp-min">15</span>°C</p>
+        <p>Max: <span id="temp-max">25</span>°C</p> 
+        <p>Pressure: <span id="pressure">1012</span> hPa</p>
+        <p>Humidity: <span id="humidity">60</span>%</p> 
+        <p>Visibility: <span id="visibility">10</span> km</p>
+        <p>Wind Speed: <span id="wind-speed">5</span> m/s</p>
+        <p>Wind Direction: <span id="wind-direction">180</span>°</p>  
+    </div>
+    <!-- <div id="icon"></div> -->
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
